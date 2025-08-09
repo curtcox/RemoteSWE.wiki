@@ -9,3 +9,8 @@ Those processes are broken down into 5 different scopes or scales that blur into
 - [[Work the Card]] understand what goal the task on the card is trying accomplish and take appropriate action.
 - [[Work the Clock]] take into account what time it is now and change appropriately.
 - [[Improve the Process]] identify how things could be changed for the better and try that. Run experiments to keep getting better.
+
+Thus, first and always, you are confronted with what to do next.
+The processes above are to help answer that question while always making progress.
+
+So, what [[next]]?
