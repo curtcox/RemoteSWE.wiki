@@ -3,7 +3,8 @@ Despite being inspired by the [Agile Manifesto](https://agilemanifesto.org/), it
 The most important part of that process is the effort toward continuous improvement especially the improvement
 of the processes.
 
-Those processes are broken down into 5 different scopes or scales that blur into each other.
+Those processes are broken down into 6 different scopes or scales that blur into each other.
+- [[Working Agreements]] that define the process as it exists now.
 - [[Work the Comms]] answer and initiate external communication via Slack, email, phone, Teams, or other.
 - [[Work the Board]] use a [[kanban]] technique to define tasks and determine what to do next.
 - [[Work the Card]] understand what goal the task on the card is trying accomplish and take appropriate action.
