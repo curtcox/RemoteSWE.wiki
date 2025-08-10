@@ -6,5 +6,5 @@
   - If the [[time box]] expired working the board, note the expiration in the [[retro garden]] and [[add a card]] to organize the board.
   - If you have a card to work, [[work the card]].
   - If you don't have a card to work,
-    - because the there are no suitable cards,
-    - because the board is empty,
+    - because the there are no suitable cards after working the board, note the problem in the [[retro garden]] and [[add a card]] to improve the board.
+    - because the board is empty, note the event in the [[retro garden]], [[add a card]] to create stories, and one to send out comms about the empty board.
