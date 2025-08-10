@@ -1,5 +1,7 @@
 # Work the Clock
 
+You always need to know what time it is. Time always matters.
+
 - Has it been [[too long]] since improving the process? [[Improve the Process]] until you are done or the [[time box]] is over.
 - Has it been [[too long]] since working the comms? [[Work the Comms]] until you are done or the [[time box]] is over. 
 - [[Work the Board]] until you are done or the [[time box]] is over.
